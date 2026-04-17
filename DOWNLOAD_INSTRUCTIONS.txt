@@ -1,0 +1,23 @@
+YOUR SITE FILES ARE READY!
+
+Location: /workspaces/default/code/dist/
+
+Files you need to upload to Netlify:
+- dist/index.html
+- dist/assets/index-CFuzLXR4.css
+- dist/assets/index-Cl0xsB2l.js
+
+WHAT TO DO:
+1. Select the ENTIRE "dist" folder from your file browser
+2. Right-click and choose "Download" or "Export"
+3. Go to https://app.netlify.com/drop
+4. Drag the "dist" folder onto the page
+5. Your site will be live!
+
+If you can't download, tell me what interface you're using:
+- VS Code?
+- Web browser?
+- Figma Make?
+- Something else?
+
+And I'll give you specific instructions for that interface!
